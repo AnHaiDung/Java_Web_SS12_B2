@@ -1,0 +1,73 @@
+{
+  "info": {
+    "_postman_id": "41f34cc9-7713-4f5e-957c-cc0c5c3fb108",
+    "name": "SS12_B2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54865067",
+    "_collection_link": "https://go.postman.co/collection/54865067-41f34cc9-7713-4f5e-957c-cc0c5c3fb108?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "ss12_b2_1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/courses",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "courses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ss12_b2_3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/courses/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "courses",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ss12_b2_4",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/courses/999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "courses",
+            "999"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
